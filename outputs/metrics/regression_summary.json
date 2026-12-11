@@ -1,0 +1,41 @@
+{
+  "split_info": {
+    "cutoff_year": 2007,
+    "train_years": [
+      1990,
+      2007
+    ],
+    "test_years": [
+      2008,
+      2011
+    ],
+    "train_rows": 462,
+    "test_rows": 120,
+    "train_pct": 79.38,
+    "test_pct": 20.62
+  },
+  "unseen_test_teams": [],
+  "results": [
+    {
+      "Model": "Linear Regression",
+      "MAE": 2.6689,
+      "MSE": 11.7866,
+      "RMSE": 3.4332,
+      "R2": 0.7454
+    },
+    {
+      "Model": "Decision Tree Regressor",
+      "MAE": 2.9,
+      "MSE": 14.3667,
+      "RMSE": 3.7903,
+      "R2": 0.6897
+    },
+    {
+      "Model": "Random Forest Regressor",
+      "MAE": 2.4971,
+      "MSE": 9.9849,
+      "RMSE": 3.1599,
+      "R2": 0.7843
+    }
+  ]
+}

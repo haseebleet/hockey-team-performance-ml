@@ -1,0 +1,77 @@
+{
+  "split_info": {
+    "cutoff_year": 2007,
+    "train_years": [
+      1990,
+      2007
+    ],
+    "test_years": [
+      2008,
+      2011
+    ],
+    "train_rows": 462,
+    "test_rows": 120,
+    "train_pct": 79.38,
+    "test_pct": 20.62
+  },
+  "train_winning_pct": 35.93,
+  "test_winning_pct": 55.0,
+  "results": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.875,
+      "Precision": 0.84,
+      "Recall": 0.9545,
+      "F1-score": 0.8936,
+      "ROC-AUC": 0.9599
+    },
+    {
+      "Model": "Decision Tree Classifier",
+      "Accuracy": 0.7917,
+      "Precision": 0.806,
+      "Recall": 0.8182,
+      "F1-score": 0.812,
+      "ROC-AUC": 0.7887
+    },
+    {
+      "Model": "Random Forest Classifier",
+      "Accuracy": 0.85,
+      "Precision": 0.8871,
+      "Recall": 0.8333,
+      "F1-score": 0.8594,
+      "ROC-AUC": 0.9435
+    }
+  ],
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        42,
+        12
+      ],
+      [
+        3,
+        63
+      ]
+    ],
+    "Decision Tree Classifier": [
+      [
+        41,
+        13
+      ],
+      [
+        12,
+        54
+      ]
+    ],
+    "Random Forest Classifier": [
+      [
+        47,
+        7
+      ],
+      [
+        11,
+        55
+      ]
+    ]
+  }
+}

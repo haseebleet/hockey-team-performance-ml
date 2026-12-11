@@ -1,0 +1,51 @@
+{
+  "random_seed": 42,
+  "mechanism": "Missing Completely At Random (MCAR) uniform random sampling without replacement per selected column",
+  "target_missing_fraction": 0.05,
+  "total_rows": 582,
+  "selected_input_columns": [
+    "Team Name",
+    "GF",
+    "GA",
+    "+/-"
+  ],
+  "protected_columns": [
+    "Wins",
+    "Win %",
+    "Year",
+    "Losses",
+    "OT Losses"
+  ],
+  "reason_year_protected": "Kept complete to allow exact chronological train-test splitting by Year prior to fitting imputers (zero data leakage).",
+  "total_selected_cells": 2328,
+  "total_introduced_missing_cells": 116,
+  "overall_introduced_pct_in_selected_features": 4.98,
+  "per_column_summary": {
+    "Team Name": {
+      "introduced_missing_count": 29,
+      "introduced_missing_pct": 4.98,
+      "total_missing_after": 29,
+      "total_missing_pct_after": 4.98
+    },
+    "GF": {
+      "introduced_missing_count": 29,
+      "introduced_missing_pct": 4.98,
+      "total_missing_after": 29,
+      "total_missing_pct_after": 4.98
+    },
+    "GA": {
+      "introduced_missing_count": 29,
+      "introduced_missing_pct": 4.98,
+      "total_missing_after": 29,
+      "total_missing_pct_after": 4.98
+    },
+    "+/-": {
+      "introduced_missing_count": 29,
+      "introduced_missing_pct": 4.98,
+      "total_missing_after": 29,
+      "total_missing_pct_after": 4.98
+    }
+  },
+  "raw_file_unchanged": "hockey_teams_raw.csv",
+  "working_file_created": "hockey_teams_missing_5pct.csv"
+}

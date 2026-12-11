@@ -1,0 +1,163 @@
+{
+  "technique_1_imputation_error": [
+    {
+      "Feature": "GF",
+      "Test Missing Cells": 5,
+      "Median Imputer MAE": 14.2,
+      "Iterative Imputer MAE": 1.198,
+      "Median Imputer RMSE": 20.332,
+      "Iterative Imputer RMSE": 2.677,
+      "MAE Reduction (%)": 91.56
+    },
+    {
+      "Feature": "GA",
+      "Test Missing Cells": 2,
+      "Median Imputer MAE": 13.0,
+      "Iterative Imputer MAE": 2.993,
+      "Median Imputer RMSE": 15.811,
+      "Iterative Imputer RMSE": 4.232,
+      "MAE Reduction (%)": 76.98
+    },
+    {
+      "Feature": "+/-",
+      "Test Missing Cells": 5,
+      "Median Imputer MAE": 32.4,
+      "Iterative Imputer MAE": 0.001,
+      "Median Imputer RMSE": 37.635,
+      "Iterative Imputer RMSE": 0.001,
+      "MAE Reduction (%)": 100.0
+    }
+  ],
+  "technique_1_reg_comparison": [
+    {
+      "Model": "Linear Regression",
+      "Imputation": "Before (Median)",
+      "MAE": 2.6689,
+      "RMSE": 3.4332,
+      "R2": 0.7454
+    },
+    {
+      "Model": "Linear Regression",
+      "Imputation": "After (Iterative)",
+      "MAE": 2.668,
+      "RMSE": 3.3831,
+      "R2": 0.7528
+    },
+    {
+      "Model": "Random Forest Regressor",
+      "Imputation": "Before (Median)",
+      "MAE": 2.4971,
+      "RMSE": 3.1599,
+      "R2": 0.7843
+    },
+    {
+      "Model": "Random Forest Regressor",
+      "Imputation": "After (Iterative)",
+      "MAE": 2.2759,
+      "RMSE": 2.824,
+      "R2": 0.8278
+    }
+  ],
+  "technique_1_clf_comparison": [
+    {
+      "Model": "Logistic Regression",
+      "Imputation": "Before (Median)",
+      "Accuracy": 0.875,
+      "F1-score": 0.8936,
+      "ROC-AUC": 0.9599
+    },
+    {
+      "Model": "Logistic Regression",
+      "Imputation": "After (Iterative)",
+      "Accuracy": 0.875,
+      "F1-score": 0.8921,
+      "ROC-AUC": 0.9658
+    },
+    {
+      "Model": "Random Forest Classifier",
+      "Imputation": "Before (Median)",
+      "Accuracy": 0.85,
+      "F1-score": 0.8594,
+      "ROC-AUC": 0.9435
+    },
+    {
+      "Model": "Random Forest Classifier",
+      "Imputation": "After (Iterative)",
+      "Accuracy": 0.8667,
+      "F1-score": 0.875,
+      "ROC-AUC": 0.9517
+    }
+  ],
+  "technique_2_reg_perm_importance": [
+    {
+      "Feature": "+/-",
+      "R2 Importance Mean": 1.5382,
+      "R2 Importance Std": 0.1648
+    },
+    {
+      "Feature": "GF",
+      "R2 Importance Mean": 0.059,
+      "R2 Importance Std": 0.0243
+    },
+    {
+      "Feature": "GA",
+      "R2 Importance Mean": 0.0231,
+      "R2 Importance Std": 0.0208
+    },
+    {
+      "Feature": "Team Name",
+      "R2 Importance Mean": 0.0077,
+      "R2 Importance Std": 0.004
+    },
+    {
+      "Feature": "Year",
+      "R2 Importance Mean": -0.0,
+      "R2 Importance Std": 0.0
+    }
+  ],
+  "technique_2_clf_perm_importance": [
+    {
+      "Feature": "+/-",
+      "ROC-AUC Importance Mean": 0.2714,
+      "ROC-AUC Importance Std": 0.044
+    },
+    {
+      "Feature": "GF",
+      "ROC-AUC Importance Mean": 0.0575,
+      "ROC-AUC Importance Std": 0.0134
+    },
+    {
+      "Feature": "GA",
+      "ROC-AUC Importance Mean": 0.0228,
+      "ROC-AUC Importance Std": 0.0117
+    },
+    {
+      "Feature": "Team Name",
+      "ROC-AUC Importance Mean": 0.0035,
+      "ROC-AUC Importance Std": 0.0056
+    },
+    {
+      "Feature": "Year",
+      "ROC-AUC Importance Mean": 0.0018,
+      "ROC-AUC Importance Std": 0.0042
+    }
+  ],
+  "technique_2_pruning_comparison": [
+    {
+      "Feature Set": "Before (With Team Name OHE)",
+      "Transformed Feature Count": 39,
+      "Reg RMSE (Wins)": 3.3831,
+      "Reg R2": 0.7528,
+      "Clf Accuracy": 0.875,
+      "Clf ROC-AUC": 0.9658
+    },
+    {
+      "Feature Set": "After (Pruned: Numeric Only)",
+      "Transformed Feature Count": 4,
+      "Reg RMSE (Wins)": 3.2376,
+      "Reg R2": 0.7736,
+      "Clf Accuracy": 0.9083,
+      "Clf ROC-AUC": 0.9669
+    }
+  ]
+}
